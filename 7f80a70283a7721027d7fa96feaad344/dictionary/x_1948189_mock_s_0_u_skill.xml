@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="f54f279b8363321027d7fa96feaad3fc" label="Skill" max_length="40" name="x_1948189_mock_s_0_u_skill" type="collection">
+        <element choice="1" label="Level" max_length="40" name="u_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Advanced" value="advanced"/>
+                <element inactive_on_update="false" label="Intermediate" value="intermediate"/>
+                <element inactive_on_update="false" label="Basic" value="basic"/>
+            </choice>
+        </element>
+        <element display="true" label="Skill" max_length="100" name="u_skill" type="string"/>
+        <element choice="1" label="Technical" max_length="40" name="u_technical" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Technical" value="technical"/>
+                <element inactive_on_update="false" label="General" value="general"/>
+                <element inactive_on_update="false" label="Language" value="language"/>
+                <element inactive_on_update="false" label="Experience" sequence="0" value="Experience"/>
+            </choice>
+        </element>
+    </element>
+</database>

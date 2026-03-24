@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="03f5fcb88377ba1027d7fa96feaad352" label="Allocation" max_length="40" name="x_1948189_mock_s_0_m2m_x_1948189_mo_x_1948189_mo" type="collection">
+        <element choice="1" label="Status" max_length="40" name="u_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Canceled" value="canceled"/>
+                <element inactive_on_update="false" label="Open" value="open"/>
+                <element inactive_on_update="false" label="Closed complet" value="closed_complet"/>
+                <element inactive_on_update="false" label="Work in progress" value="work_in_progress"/>
+            </choice>
+        </element>
+        <element label="Task" max_length="32" name="u_task" reference="x_1948189_mock_s_0_project_task" type="reference"/>
+        <element attributes="encode_utf8=false" label="Teams" max_length="32" name="x_1948189_mock_s_0_u_team" reference="x_1948189_mock_s_0_u_team" type="reference"/>
+        <element attributes="encode_utf8=false" label="Projects" max_length="32" name="x_1948189_mock_s_0_u_projects" reference="x_1948189_mock_s_0_u_projects" type="reference"/>
+        <index name="index">
+            <element name="u_task"/>
+        </index>
+        <index name="index2">
+            <element name="x_1948189_mock_s_0_u_projects"/>
+        </index>
+        <index name="index3">
+            <element name="x_1948189_mock_s_0_u_team"/>
+        </index>
+    </element>
+</database>

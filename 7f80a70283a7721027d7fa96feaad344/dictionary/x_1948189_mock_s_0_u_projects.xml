@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d6a7ef9b8323321027d7fa96feaad38b" extends="task" label="Project" max_length="40" name="x_1948189_mock_s_0_u_projects" type="collection">
+        <element label="Cancellation reason" max_length="200" name="u_cancellation_reason" type="string"/>
+        <element label="End date" max_length="40" name="u_end_date" type="glide_date"/>
+        <element default="BRL;0" label="Estimated budget" max_length="20" name="u_estimated_budget" type="currency"/>
+        <element label="Budget difference" max_length="20" name="u_budget_difference" read_only="true" type="currency"/>
+        <element label="Manager" max_length="32" name="u_manager" reference="x_1948189_mock_s_0_u_team" reference_qual="u_position=manager^EQ" reference_qual_condition="u_position=manager^EQ" type="reference"/>
+        <element label="Name" mandatory="true" max_length="100" name="u_name" type="string"/>
+        <element default="BRL;0" label="Actual budget" max_length="20" name="u_actual_budget" type="currency"/>
+        <element label="Start date" max_length="40" name="u_start_date" type="glide_date"/>
+    </element>
+</database>

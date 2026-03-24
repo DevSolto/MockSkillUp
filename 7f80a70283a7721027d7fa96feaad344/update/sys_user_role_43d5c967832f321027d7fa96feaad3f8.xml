@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>The "God" of the application. Has full access (Create, Read, Update, Delete) to all application tables. Can configure the base Skills and manage everything.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>nnu7JFPFANm/iztLKimgPbc4H1OqV0sH2ZqL4MJNN7s=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1948189_mock_s_0.Project Admin</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>Project Admin</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 18:45:39</sys_created_on>
+        <sys_id>43d5c967832f321027d7fa96feaad3f8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0.Project Admin</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_user_role_43d5c967832f321027d7fa96feaad3f8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 18:47:30</sys_updated_on>
+    </sys_user_role>
+</record_update>

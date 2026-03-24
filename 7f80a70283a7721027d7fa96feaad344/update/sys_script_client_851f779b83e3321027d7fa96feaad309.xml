@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description>Apply Regex to only accept format with dots and dashes.</description>
+        <field>u_cpf</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages>cpf inválido ex: (123.456.789-10)</messages>
+        <name>EDX validate cpf format</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+    // Ignora a execução no carregamento da tela ou se o campo for limpo
+    if (isLoading || newValue === '') {
+        return;
+    }
+
+    // Remove qualquer mensagem antiga antes de processar
+    g_form.hideFieldMsg('u_cpf');
+
+    // Remove tudo que não for número (limpa pontos e traços temporariamente)
+    var strCleanCpf = newValue.replace(/[^\d]/g, '');
+
+    // 1. Verificação de tamanho e de sequências bloqueadas (ex: 111.111.111-11)
+    if (strCleanCpf.length !== 11 || /^(\d)\1{10}$/.test(strCleanCpf)) {
+        // CORREÇÃO AQUI: Limpar o valor PRIMEIRO, mostrar a mensagem DEPOIS.
+        g_form.clearValue('u_cpf');
+        g_form.showFieldMsg('u_cpf', 'CPF inválido. Verifique os números digitados.', 'error');
+        return;
+    }
+
+    // Variáveis tipadas conforme a norma técnica para o cálculo matemático
+    var intSum = 0;
+    var intRest = 0;
+    var intIndex = 0;
+
+    // 2. Cálculo do primeiro dígito verificador
+    for (intIndex = 1; intIndex <= 9; intIndex++) {
+        intSum = intSum + parseInt(strCleanCpf.substring(intIndex - 1, intIndex)) * (11 - intIndex);
+    }
+    intRest = (intSum * 10) % 11;
+    if ((intRest === 10) || (intRest === 11)) {
+        intRest = 0;
+    }
+    if (intRest !== parseInt(strCleanCpf.substring(9, 10))) {
+        g_form.clearValue('u_cpf');
+        g_form.showFieldMsg('u_cpf', 'CPF inválido. O primeiro dígito verificador está incorreto.', 'error');
+        return;
+    }
+
+    // 3. Cálculo do segundo dígito verificador
+    intSum = 0;
+    for (intIndex = 1; intIndex <= 10; intIndex++) {
+        intSum = intSum + parseInt(strCleanCpf.substring(intIndex - 1, intIndex)) * (12 - intIndex);
+    }
+    intRest = (intSum * 10) % 11;
+    if ((intRest === 10) || (intRest === 11)) {
+        intRest = 0;
+    }
+    if (intRest !== parseInt(strCleanCpf.substring(10, 11))) {
+        g_form.clearValue('u_cpf');
+        g_form.showFieldMsg('u_cpf', 'CPF inválido. O segundo dígito verificador está incorreto.', 'error');
+        return;
+    }
+
+    // 4. Se o script chegou até aqui, o CPF é matematicamente válido!
+    // Aplicação da máscara de formatação (XXX.XXX.XXX-XX)
+    var strFormattedCpf = strCleanCpf.replace(/(\d{3})(\d{3})(\d{3})(\d{2})/, "$1.$2.$3-$4");
+
+    // Previne loops infinitos (o script só chama setValue se a máscara estiver faltando)
+    if (newValue !== strFormattedCpf) {
+        g_form.setValue('u_cpf', strFormattedCpf);
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 13:40:01</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>851f779b83e3321027d7fa96feaad309</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>EDX validate cpf format</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_script_client_851f779b83e3321027d7fa96feaad309</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 14:47:59</sys_updated_on>
+        <table>x_1948189_mock_s_0_u_team</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

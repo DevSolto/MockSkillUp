@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Default access control on x_1948189_mock_s_0_u_contact</description>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1948189_mock_s_0_u_contact</name>
+        <operation display_value="delete">delete</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 13:19:28</sys_created_on>
+        <sys_id>f46b7f9383e3321027d7fa96feaad399</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0_u_contact</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_security_acl_f46b7f9383e3321027d7fa96feaad399</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 13:19:28</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</application>
+        <file_path/>
+        <instance_id>0923d9093bc25a54677f04e0b5e45ae3</instance_id>
+        <instance_name>dev291363</instance_name>
+        <name>sys_security_acl_f46b7f9383e3321027d7fa96feaad399</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description>Default access control on x_1948189_mock_s_0_u_contact</description><local_or_existing>Existing</local_or_existing><name>x_1948189_mock_s_0_u_contact</name><operation display_value="delete">delete</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-16 13:19:28</sys_created_on><sys_id>f46b7f9383e3321027d7fa96feaad399</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1948189_mock_s_0_u_contact</sys_name><sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope><sys_update_name>sys_security_acl_f46b7f9383e3321027d7fa96feaad399</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-16 13:19:28</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>1603132839</payload_hash>
+        <record_name>x_1948189_mock_s_0_u_contact</record_name>
+        <reverted_from/>
+        <source>7111ab4283a7721027d7fa96feaad340</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 13:19:28</sys_created_on>
+        <sys_id>b06b7f9383e3321027d7fa96feaad39e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf6cd328c0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 13:19:28</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>706b7f9394e332103c4057ce04444c9d</update_guid>
+        <update_guid_history>706b7f9394e332103c4057ce04444c9d:1603132839</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 13:12:02</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>077d0bcf3c9e4a20811bf7826f460900</sys_id>
+        <sys_metadata>f46b7f9383e3321027d7fa96feaad399</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0_u_contact</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_parent display_value="">bc6b7f9383e3321027d7fa96feaad3a4</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_scope_delete display_value="">401f8fe27e8545caa2b939b440eb29f9</sys_scope_delete>
+        <sys_update_name>sys_security_acl_f46b7f9383e3321027d7fa96feaad399</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_f46b7f9383e3321027d7fa96feaad399">b06b7f9383e3321027d7fa96feaad39e</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 13:12:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

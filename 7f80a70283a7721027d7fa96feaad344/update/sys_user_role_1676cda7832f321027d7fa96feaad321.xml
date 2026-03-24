@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role">
+    <sys_user_role action="INSERT_OR_UPDATE">
+        <assignable_by/>
+        <can_delegate>true</can_delegate>
+        <description>The Operational (Intern) level has read access to the projects they are assigned to. They can update the status and hours worked on their tasks. They can read notifications and create bug reports.</description>
+        <elevated_privilege>false</elevated_privilege>
+        <federated_id>PS1/aMSdrlbtjfAaX8lwztZQF5RxnkWAST+gc5epv/Q=</federated_id>
+        <grantable>true</grantable>
+        <includes_roles/>
+        <name>x_1948189_mock_s_0.Intern / Team Member</name>
+        <scoped_admin>false</scoped_admin>
+        <suffix>Intern / Team Member</suffix>
+        <sys_class_name>sys_user_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 18:48:00</sys_created_on>
+        <sys_id>1676cda7832f321027d7fa96feaad321</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0.Intern / Team Member</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_user_role_1676cda7832f321027d7fa96feaad321</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 18:48:00</sys_updated_on>
+    </sys_user_role>
+</record_update>

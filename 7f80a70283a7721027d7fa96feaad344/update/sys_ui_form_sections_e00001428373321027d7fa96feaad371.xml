@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="e00001428373321027d7fa96feaad371" sys_domain="global" table="x_1948189_mock_s_0_u_bug" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-24 12:44:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>600001428373321027d7fa96feaad391</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1948189_mock_s_0_u_bug" name="x_1948189_mock_s_0_u_bug" sys_domain="global" view="Default view">e00001428373321027d7fa96feaad371</sys_ui_form>
+            <sys_ui_section caption="New section 1" display_value="New section 1" name="x_1948189_mock_s_0_u_bug" sys_domain="global" view="Default view">240001428373321027d7fa96feaad302</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-24 12:44:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-24 12:44:06</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a80001428373321027d7fa96feaad392</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1948189_mock_s_0_u_bug" name="x_1948189_mock_s_0_u_bug" sys_domain="global" view="Default view">e00001428373321027d7fa96feaad371</sys_ui_form>
+            <sys_ui_section caption="Bug" display_value="Bug" name="x_1948189_mock_s_0_u_bug" sys_domain="global" view="Default view">4e8fa4bc8337ba1027d7fa96feaad354</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-24 12:44:06</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1948189_mock_s_0_u_bug</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-24 12:44:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>e00001428373321027d7fa96feaad371</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1948189_mock_s_0_u_bug</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+            <sys_update_name>sys_ui_form_sections_e00001428373321027d7fa96feaad371</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-03-24 12:44:05</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

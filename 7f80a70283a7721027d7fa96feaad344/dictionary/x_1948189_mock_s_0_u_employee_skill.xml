@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="6804c43d8373321027d7fa96feaad312" label="Employee skill" max_length="40" name="x_1948189_mock_s_0_u_employee_skill" type="collection">
+        <element attributes="encode_utf8=false" label="Teams" max_length="32" name="x_1948189_mock_s_0_u_team" reference="x_1948189_mock_s_0_u_team" type="reference"/>
+        <element choice="1" label="Level" max_length="40" name="u_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Intermediate" value="intermediate"/>
+                <element inactive_on_update="false" label="Basic" value="basic"/>
+                <element inactive_on_update="false" label="Advanced" value="advanced"/>
+            </choice>
+        </element>
+        <element attributes="encode_utf8=false" label="Skills" max_length="32" name="x_1948189_mock_s_0_u_skill" reference="x_1948189_mock_s_0_u_skill" type="reference"/>
+        <index name="index">
+            <element name="x_1948189_mock_s_0_u_skill"/>
+        </index>
+        <index name="index2">
+            <element name="x_1948189_mock_s_0_u_team"/>
+        </index>
+    </element>
+</database>

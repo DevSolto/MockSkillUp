@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1948189_mock_s_0_u_team</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>EDX auto-Assign Group by Position</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+
+    // Mapeamento: 'Valor técnico do Cargo' : 'SYS_ID do Grupo'
+    var groupMap = {
+        'intern': 'm0ck5k1llupgrp7eammemb3r50000004',
+        'monitor': '5aec118e8337321027d7fa96feaad314',
+        'manager': 'm0ck5k1llupgrpmanag3m3nt00000003'
+    };
+
+    // Descobrir qual é o sys_id do grupo correspondente ao cargo atual
+    var groupId = groupMap[current.u_position.toString()];
+
+    // Se existir um sys_id mapeado para este cargo, avançamos
+    if (groupId) {
+
+		var managedGroups = [
+            'm0ck5k1llupgrp7eammemb3r50000004', 
+            '5aec118e8337321027d7fa96feaad314', 
+            'm0ck5k1llupgrpmanag3m3nt00000003'
+        ];
+
+        var grClean = new GlideRecord('sys_user_grmember');
+        grClean.addQuery('user', current.sys_id); 
+        grClean.addQuery('group', 'IN', managedGroups.join(','));
+        grClean.query();
+        grClean.deleteMultiple();
+        
+        // Procurar o grupo DIRETAMENTE pelo sys_id para pegar o nome dele
+        var grGroup = new GlideRecord('sys_user_group');
+        if (grGroup.get(groupId)) { 
+            
+            // 2. O SEGREDO: Consultar a tabela de membros de grupo (sys_user_grmember)
+            var grMember = new GlideRecord('sys_user_grmember');
+            grMember.addQuery('user', current.sys_id); // Procura se o João...
+            grMember.addQuery('group', groupId);       // ...já está neste grupo
+            grMember.query();
+
+            // 3. Se não estiver no grupo, criamos a relação lá na tabela grMember!
+            if (!grMember.hasNext()) {
+                grMember.initialize(); // Prepara uma linha em branco na tabela de membros
+                grMember.user = current.sys_id; // Coloca o ID do João
+                grMember.group = groupId; // Coloca o ID do Grupo
+                grMember.insert(); // Salva a relação
+                
+                // Mensagem de sucesso
+                gs.addInfoMessage('User automatically added to the group: ' + grGroup.name);
+            }
+        } else {
+            // Mensagem de erro caso o sys_id inserido no script seja inválido ou apagado
+            gs.addErrorMessage('Automation error: The group with SYS_ID "' + groupId + '" was not found in the system.');
+        }
+    }
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 19:16:42</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>aa201db183fb321027d7fa96feaad3d8</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>EDX auto-Assign Group by Position</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_script_aa201db183fb321027d7fa96feaad3d8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-24 17:02:56</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=aa201db183fb321027d7fa96feaad3d8"/>
+</record_update>

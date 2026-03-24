@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>none</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>AES</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>1890a70283a7721027d7fa96feaad3bb</logo>
+        <menu/>
+        <name>Mock SkillUp</name>
+        <package_json/>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>permissive</runtime_access_tracking>
+        <scope>x_1948189_mock_s_0</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description>The Mock SkillUp application is a customized ecosystem developed on the ServiceNow platform. Its purpose is to centralize human capital management, technical training and automation of internal services at EDX (Extreme Group).</short_description>
+        <source>x_1948189_mock_s_0</source>
+        <store_correlation_id/>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-12 14:09:52</sys_created_on>
+        <sys_id>7f80a70283a7721027d7fa96feaad344</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-12 14:09:55</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.0.0</version>
+    </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=7f80a70283a7721027d7fa96feaad344"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/jpeg</content_type>
+        <file_name>logo extreme.jpg</file_name>
+        <hash>cca71af49667b480853ae63b25042214b6a5882561bdcff49d031e841220f8df</hash>
+        <image_height>200</image_height>
+        <image_width>200</image_width>
+        <size_bytes>4190</size_bytes>
+        <size_compressed>3861</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-12 14:09:54</sys_created_on>
+        <sys_id>1890a70283a7721027d7fa96feaad3bb</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-12 14:09:55</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>7f80a70283a7721027d7fa96feaad344</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="logo extreme.jpg" sys_id="1890a70283a7721027d7fa96feaad3bb">1890a70283a7721027d7fa96feaad3bb</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-12 14:09:54</sys_created_on>
+        <sys_id>5890a70283a7721027d7fa96feaad3bb</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>5136</length>
+        <position>1</position>
+        <sys_attachment display_value="logo extreme.jpg" sys_id="1890a70283a7721027d7fa96feaad3bb">1890a70283a7721027d7fa96feaad3bb</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-12 14:09:54</sys_created_on>
+        <sys_id>1c90a70283a7721027d7fa96feaad3bb</sys_id>
+    </sys_attachment_doc>
+</record_update>

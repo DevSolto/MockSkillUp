@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m">
+    <sys_m2m action="DELETE">
+        <from_table>x_1948189_mock_s_0_u_team</from_table>
+        <m2m_from_field>x_1948189_mock_s_0_u_team</m2m_from_field>
+        <m2m_from_label>Skills</m2m_from_label>
+        <m2m_table>x_1948189_mock_s_0_u_employee_skill</m2m_table>
+        <m2m_to_field>x_1948189_mock_s_0_u_skill</m2m_to_field>
+        <m2m_to_label>Teams</m2m_to_label>
+        <sys_class_name>sys_m2m</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 12:37:53</sys_created_on>
+        <sys_id>b2a1bf1f8363321027d7fa96feaad33a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0_u_employee_skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_m2m_b2a1bf1f8363321027d7fa96feaad33a</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 12:37:53</sys_updated_on>
+        <to_table>x_1948189_mock_s_0_u_skill</to_table>
+        <u_status/>
+        <u_task/>
+    </sys_m2m>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</application>
+        <file_path/>
+        <instance_id>0923d9093bc25a54677f04e0b5e45ae3</instance_id>
+        <instance_name>dev291363</instance_name>
+        <name>sys_m2m_b2a1bf1f8363321027d7fa96feaad33a</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_m2m"><sys_m2m action="INSERT_OR_UPDATE"><from_table>x_1948189_mock_s_0_u_team</from_table><m2m_from_field>x_1948189_mock_s_0_u_team</m2m_from_field><m2m_from_label>Skills</m2m_from_label><m2m_table>x_1948189_mock_s_0_u_employee_skill</m2m_table><m2m_to_field>x_1948189_mock_s_0_u_skill</m2m_to_field><m2m_to_label>Teams</m2m_to_label><sys_class_name>sys_m2m</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-16 12:37:53</sys_created_on><sys_id>b2a1bf1f8363321027d7fa96feaad33a</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1948189_mock_s_0_u_employee_skill</sys_name><sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope><sys_update_name>sys_m2m_b2a1bf1f8363321027d7fa96feaad33a</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-16 12:37:53</sys_updated_on><to_table>x_1948189_mock_s_0_u_skill</to_table><u_status/><u_task/></sys_m2m></record_update>]]></payload>
+        <payload_hash>587601935</payload_hash>
+        <record_name>x_1948189_mock_s_0_u_employee_skill</record_name>
+        <reverted_from/>
+        <source>7111ab4283a7721027d7fa96feaad340</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 12:37:54</sys_created_on>
+        <sys_id>37d1fbdf8363321027d7fa96feaad3a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf6a722230000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 12:37:54</sys_updated_on>
+        <type>Many to Many Definition</type>
+        <update_guid>f3d1fbdf93633210fe4ce708af189da8</update_guid>
+        <update_guid_history>f3d1fbdf93633210fe4ce708af189da8:587601935</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-23 13:31:58</sys_created_on>
+        <sys_db_object display_value="" name="sys_m2m">sys_m2m</sys_db_object>
+        <sys_id>5dcd91d8c5a94866a64436411b549e01</sys_id>
+        <sys_metadata>b2a1bf1f8363321027d7fa96feaad33a</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1948189_mock_s_0_u_employee_skill</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_scope_delete display_value="">401f8fe27e8545caa2b939b440eb29f9</sys_scope_delete>
+        <sys_update_name>sys_m2m_b2a1bf1f8363321027d7fa96feaad33a</sys_update_name>
+        <sys_update_version display_value="sys_m2m_b2a1bf1f8363321027d7fa96feaad33a">37d1fbdf8363321027d7fa96feaad3a9</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-23 13:31:58</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

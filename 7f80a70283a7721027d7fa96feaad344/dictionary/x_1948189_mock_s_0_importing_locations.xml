@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1e6881f783ebb21027d7fa96feaad363" extends="sys_import_set_row" label="Importing Locations" max_length="40" name="x_1948189_mock_s_0_importing_locations" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=ConcatUF+Mun;IBGE;IBGE7;UF;Município;Região;População 2010;Porte;Capital;Parent;" label="ConcatUF+Mun;IBGE;IBGE7;UF;Município;Região;População 2010;Porte;Capital;Parent;" max_length="203" name="u_rplcd_n_ascii_204908758" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b511b13b8323f21027d7fa96feaad3ad" extends="sys_import_set_row" label="Importing Location 2.0" max_length="40" name="x_1948189_mock_s_0_importing_location_2_0" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Região" label="Região" max_length="40" name="u_rplcd_n_ascii_423909841" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=UF" label="UF" max_length="40" name="u_uf" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Parent" label="Parent" max_length="40" name="u_parent" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Município" label="Município" max_length="40" name="u_rplcd_n_ascii_1936966730" type="string"/>
+    </element>
+</database>

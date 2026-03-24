@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b2ca63538363321027d7fa96feaad3ca" extends="task" label="Project task" max_length="40" name="x_1948189_mock_s_0_project_task" type="collection">
+        <element label="Project" max_length="32" name="u_project" reference="x_1948189_mock_s_0_u_projects" type="reference"/>
+        <element label="End date" max_length="40" name="u_end_date" type="glide_date"/>
+        <element label="Start date" max_length="40" name="u_start_date" type="glide_date"/>
+        <element label="Dependencies" max_length="200" name="u_dependecies" type="string"/>
+        <element label="Estimated time" max_length="40" name="u_estimated_time" type="glide_duration"/>
+    </element>
+</database>

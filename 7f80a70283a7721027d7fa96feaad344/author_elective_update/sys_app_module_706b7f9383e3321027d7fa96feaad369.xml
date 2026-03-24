@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="Contact">f46b7f9383e3321027d7fa96feaad34b</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Contacts</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1948189_mock_s_0_u_contact</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1948189_mock_s_0.contact_user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 13:19:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>706b7f9383e3321027d7fa96feaad369</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Contacts</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_update_name>sys_app_module_706b7f9383e3321027d7fa96feaad369</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 13:19:28</sys_updated_on>
+        <timeline_page/>
+        <title>Contacts</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</application>
+        <file_path/>
+        <instance_id>0923d9093bc25a54677f04e0b5e45ae3</instance_id>
+        <instance_name>dev291363</instance_name>
+        <name>sys_app_module_706b7f9383e3321027d7fa96feaad369</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="Contact">f46b7f9383e3321027d7fa96feaad34b</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>Contacts</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_1948189_mock_s_0_u_contact</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><require_confirmation>true</require_confirmation><roles>x_1948189_mock_s_0.contact_user</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-03-16 13:19:28</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>706b7f9383e3321027d7fa96feaad369</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Contacts</sys_name><sys_overrides/><sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package><sys_policy/><sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope><sys_update_name>sys_app_module_706b7f9383e3321027d7fa96feaad369</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-03-16 13:19:28</sys_updated_on><timeline_page/><title>Contacts</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>754233761</payload_hash>
+        <record_name>Contacts</record_name>
+        <reverted_from/>
+        <source>7111ab4283a7721027d7fa96feaad340</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-16 13:19:28</sys_created_on>
+        <sys_id>7c6b7f9383e3321027d7fa96feaad36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19cf6cd31170000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-16 13:19:28</sys_updated_on>
+        <type>Module</type>
+        <update_guid>3c6b7f93b6e3321090efae7a891cac6b</update_guid>
+        <update_guid_history>3c6b7f93b6e3321090efae7a891cac6b:754233761</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Contacts">3e00e43c83b3ba1027d7fa96feaad306</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-20 13:12:02</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>2e56b31d377b4d2e8da86c08d87afee9</sys_id>
+        <sys_metadata>706b7f9383e3321027d7fa96feaad369</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Contacts</sys_name>
+        <sys_package display_value="Mock SkillUp" source="x_1948189_mock_s_0">7f80a70283a7721027d7fa96feaad344</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Mock SkillUp">7f80a70283a7721027d7fa96feaad344</sys_scope>
+        <sys_scope_delete display_value="">401f8fe27e8545caa2b939b440eb29f9</sys_scope_delete>
+        <sys_update_name>sys_app_module_706b7f9383e3321027d7fa96feaad369</sys_update_name>
+        <sys_update_version display_value="sys_app_module_706b7f9383e3321027d7fa96feaad369">7c6b7f9383e3321027d7fa96feaad36c</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-20 13:12:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

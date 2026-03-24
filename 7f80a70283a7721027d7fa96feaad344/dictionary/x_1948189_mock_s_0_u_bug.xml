@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5aebff9383e3321027d7fa96feaad3d4" label="Bug" max_length="40" name="x_1948189_mock_s_0_u_bug" type="collection">
+        <element choice="1" label="Severity" max_length="40" name="u_severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="High" value="high"/>
+                <element inactive_on_update="false" label="Low" value="low"/>
+                <element inactive_on_update="false" label="Medium" value="medium"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="8000" name="u_description" type="html"/>
+        <element label="Project" max_length="32" name="u_project" reference="x_1948189_mock_s_0_u_projects" type="reference"/>
+        <element label="Assigned to" max_length="32" name="u_assigned_to" reference="sys_user" type="reference"/>
+        <element label="Reproduction steps" max_length="8000" name="u_reproduction_steps" type="html"/>
+        <element label="Task" max_length="32" name="u_task" reference="task" type="reference"/>
+        <element label="Short desciption" max_length="200" name="u_short_description" type="string"/>
+        <element label="Requester" max_length="100" name="u_requester" type="string"/>
+        <index name="index">
+            <element name="u_assigned_to"/>
+        </index>
+        <index name="index2">
+            <element name="u_project"/>
+        </index>
+        <index name="index3">
+            <element name="u_task"/>
+        </index>
+    </element>
+</database>

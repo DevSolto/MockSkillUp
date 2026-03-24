@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="eb167bd783a3321027d7fa96feaad3da" label="Notice" max_length="40" name="x_1948189_mock_s_0_u_notice" type="collection">
+        <element label="Active" max_length="40" name="u_active" type="boolean"/>
+        <element label="Project" max_length="32" name="u_project" reference="x_1948189_mock_s_0_u_projects" type="reference"/>
+        <element display="true" label="Notice" max_length="100" name="u_notice" type="string"/>
+        <element choice="1" label="Urgency" max_length="40" name="u_urgency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" value="low"/>
+                <element inactive_on_update="false" label="High" value="high"/>
+                <element inactive_on_update="false" label="Medium" value="medium"/>
+            </choice>
+        </element>
+        <element choice="1" label="Categoty" max_length="40" name="u_category" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Information" value="information"/>
+                <element inactive_on_update="false" label="Event" value="event"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="200" name="u_description" type="string"/>
+        <index name="index">
+            <element name="u_project"/>
+        </index>
+    </element>
+</database>

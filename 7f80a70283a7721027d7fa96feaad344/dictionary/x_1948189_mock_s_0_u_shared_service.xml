@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="786ab75383a3321027d7fa96feaad303" extends="task" label="Shared Service" max_length="40" name="x_1948189_mock_s_0_u_shared_service" type="collection">
+        <element label="Catalog item" max_length="32" name="u_catalog_item" reference="sc_cat_item" type="reference"/>
+        <element label="Requester" max_length="100" name="u_requester" type="string"/>
+    </element>
+</database>

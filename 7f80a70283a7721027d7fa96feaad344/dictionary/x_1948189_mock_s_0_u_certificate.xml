@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b87d252a83a7361027d7fa96feaad3c4" label="Certificate" max_length="40" name="x_1948189_mock_s_0_u_certificate" type="collection">
+        <element label="Intern" max_length="32" name="u_intern" reference="x_1948189_mock_s_0_u_team" type="reference"/>
+        <element label="Course" max_length="32" name="u_course" reference="x_1948189_mock_s_0_u_course" type="reference"/>
+        <element label="Hours amount" max_length="40" name="u_hours_amount" type="glide_duration"/>
+        <element label="Attachment" max_length="40" name="u_attachment" type="file_attachment"/>
+        <element label="Issue date" max_length="40" name="u_issue_date" type="glide_date"/>
+        <index name="index">
+            <element name="u_course"/>
+        </index>
+        <index name="index2">
+            <element name="u_intern"/>
+        </index>
+    </element>
+</database>

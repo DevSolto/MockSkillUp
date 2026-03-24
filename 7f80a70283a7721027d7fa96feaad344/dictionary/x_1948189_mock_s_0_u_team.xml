@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="c000216e8327361027d7fa96feaad386" extends="sys_user" label="Team" max_length="40" name="x_1948189_mock_s_0_u_team" type="collection">
+        <element label="Termination date" max_length="40" name="u_termidation_date" type="glide_date"/>
+        <element label="Cpf" mandatory="true" max_length="15" name="u_cpf" type="string"/>
+        <element label="Salary" max_length="20" name="u_salary" type="currency"/>
+        <element choice="1" label="Position" mandatory="true" max_length="40" name="u_position" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monitor" value="monitor"/>
+                <element inactive_on_update="false" label="Intern" value="intern"/>
+                <element inactive_on_update="false" label="Manager" value="manager"/>
+            </choice>
+        </element>
+        <element label="Admission date" mandatory="true" max_length="40" name="u_admission_date" type="glide_date"/>
+    </element>
+</database>
